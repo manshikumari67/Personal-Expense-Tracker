@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "title": "Lunch",
+        "amount": 560.0,
+        "category": "Food",
+        "description": "Eating Biryani in lunch",
+        "date": "25-10-2026"
+    },
+    {
+        "id": 2,
+        "title": "Groceries",
+        "amount": 1250.0,
+        "category": "Home Essentials",
+        "description": "Buying home essentials",
+        "date": "26-11-2026"
+    }
+]

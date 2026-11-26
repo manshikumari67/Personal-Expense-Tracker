@@ -1,0 +1,9 @@
+
+{
+  "scripts": {
+    "dev": "concurrently \"python -m uvicorn main:app --reload\" \"npm --prefix frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
