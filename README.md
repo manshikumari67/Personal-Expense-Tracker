@@ -211,15 +211,7 @@ An expense object has these fields:
 
 With the backend running, open **Swagger UI** at <http://127.0.0.1:8000/docs>. It lists the implemented routes and lets you submit requests interactively.
 
-## 🖼️ Screenshots
 
-No screenshots are included yet. Add genuine captures of the running application in this section before publishing the portfolio README.
-
-| View | Screenshot |
-|---|---|
-| Dashboard | _Add a real Dashboard screenshot here._ |
-| Expenses | _Add a real Expenses screenshot here._ |
-| Analytics | _Add a real Analytics screenshot here._ |
 
 ## 🧪 Example API Request
 
